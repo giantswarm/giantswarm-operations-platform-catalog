@@ -6,7 +6,7 @@ annotations:
   - "- name: Support\n  url: https://github.com/giantswarm/backstage/issues\n"
 chartApiVersion: v2
 chartFile: backstage-3.63.1.tgz
-dateCreated: '2026-12-11T13:27:17.994055Z'
-digest: 73008d29e6bdcd38c7bdb43e3481d93b9529bffd3f55c738788d3612bef92c32
+dateCreated: '2026-12-11T13:39:26.813846Z'
+digest: 7c6d598bcab539fe8943175813c10d91729f6d63af849e47bd5e76af28474854
 home: https://github.com/giantswarm/backstage
 icon: https://s.giantswarm.io/app-icons/backstage/1/icon.svg
