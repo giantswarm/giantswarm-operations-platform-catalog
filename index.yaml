@@ -35855,6 +35855,28 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/docs/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-operations-platform-catalog/docs-app-2.25.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/docs/refs/tags/v2.25.0/README.md
+      io.giantswarm.application.team: sig-docs
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/docs/refs/tags/v2.25.0/helm/docs-app/values.schema.json
+    apiVersion: v1
+    appVersion: 2.25.0
+    created: "2026-12-21T16:01:29.181640626Z"
+    description: Giant Swarm documentation published at https://docs.giantswarm.io/
+    digest: 644fbcae332530868f4db516505ea4bd57c8142ecce4e35927f8811607278704
+    home: https://github.com/giantswarm/docs/
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: docs-app
+    sources:
+    - https://github.com/giantswarm/docs
+    urls:
+    - https://giantswarm.github.io/giantswarm-operations-platform-catalog/docs-app-2.25.0.tgz
+    version: 2.25.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/docs/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-operations-platform-catalog/docs-app-2.24.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/docs/refs/tags/v2.24.0/README.md
       io.giantswarm.application.team: sig-docs
@@ -109891,4 +109913,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-operations-platform-catalog/web-assets-app-0.8.0.tgz
     version: 0.8.0
-generated: "2026-12-21T15:29:51.247491958Z"
+generated: "2026-12-21T16:01:29.181006009Z"
